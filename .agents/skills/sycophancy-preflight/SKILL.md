@@ -4,7 +4,7 @@ description: Checks user input for patterns that induce sycophantic responses. I
 license: Apache-2.0
 compatibility: no additional requirements
 metadata:
-  author: maratdavudov
+  author: marat-davudov
   version: "1.0"
 ---
 
